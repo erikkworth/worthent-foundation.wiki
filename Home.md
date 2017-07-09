@@ -21,4 +21,4 @@ compile 'com.worthent.foundation:worthent-foundation:1.0.0'
 ```
 
 **License:**
-Eclipse Public License - v 1.0
+[Eclipse Public License - v 1.0](https://github.com/erikkworth/worthent-foundation/blob/master/LICENSE)
